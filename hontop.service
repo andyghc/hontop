@@ -1,0 +1,17 @@
+[Unit]
+Description=Hontop — Honcho Dashboard
+After=network.target
+
+[Service]
+Type=simple
+User=andy
+WorkingDirectory=/opt/hontop
+Environment=HONCHO_API_URL=http://localhost:8000
+Environment=HONCHO_WORKSPACE=hermes
+Environment=HONTOP_PORT=8080
+ExecStart=/usr/local/hermes-agent/venv/bin/python /opt/hontop/app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

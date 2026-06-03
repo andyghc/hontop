@@ -1,0 +1,5 @@
+# ◈ Hontop — Honcho Dashboard
+# https://github.com/andyghc/hontop
+
+fastapi>=0.115
+uvicorn[standard]>=0.34
